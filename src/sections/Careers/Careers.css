@@ -1,0 +1,130 @@
+.careers {
+    background-color: var(--bg-color-light);
+    position: relative;
+}
+
+.careers-content {
+    display: flex;
+    padding: 60px;
+    gap: 50px;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    border-left: 5px solid var(--accent-cyan);
+}
+
+.careers-content::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(6, 182, 212, 0.15) 0%, rgba(15, 23, 42, 0) 70%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.careers-text {
+    flex: 1;
+}
+
+.careers-text .subtitle {
+    color: var(--accent-blue);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.careers-text h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 20px;
+}
+
+.careers-text p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.benefits-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.benefits-list span {
+    color: var(--text-main);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+
+.careers-btn {
+    font-size: 1.05rem;
+    padding: 14px 32px;
+}
+
+.careers-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-placeholder {
+    width: 100%;
+    max-width: 400px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px dashed rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 5rem;
+    position: relative;
+}
+
+.image-placeholder::after {
+    content: 'Join Us';
+    position: absolute;
+    bottom: 20px;
+    font-size: 1rem;
+    color: var(--text-muted);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+@media (max-width: 992px) {
+    .careers-content {
+        flex-direction: column;
+        padding: 40px;
+    }
+
+    .careers-image {
+        width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .careers-content {
+        padding: 30px 20px;
+    }
+
+    .careers-text h2 {
+        font-size: 2rem;
+    }
+
+    .benefits-list {
+        grid-template-columns: 1fr;
+    }
+}
